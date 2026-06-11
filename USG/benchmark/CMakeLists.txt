@@ -1,0 +1,19 @@
+set(CMAKE_CXX_STANDARD 17)
+
+add_executable(usg_interval_contain usg_interval_contain.cc)
+target_link_libraries(usg_interval_contain UTIL)
+target_compile_options(usg_interval_contain PRIVATE -Wall ${OpenMP_CXX_FLAGS})
+target_link_libraries(usg_interval_contain ${OpenMP_CXX_FLAGS})
+target_link_libraries(usg_interval_contain OpenMP::OpenMP_CXX)
+
+add_executable(usg_interval_overlap usg_interval_overlap.cc)
+target_link_libraries(usg_interval_overlap UTIL)
+target_compile_options(usg_interval_overlap PRIVATE -Wall ${OpenMP_CXX_FLAGS})
+target_link_libraries(usg_interval_overlap ${OpenMP_CXX_FLAGS})
+target_link_libraries(usg_interval_overlap OpenMP::OpenMP_CXX)
+
+add_executable(test_usg_interval_relation_mapping test_usg_interval_relation_mapping.cc)
+target_link_libraries(test_usg_interval_relation_mapping UTIL)
+target_compile_options(test_usg_interval_relation_mapping PRIVATE -Wall ${OpenMP_CXX_FLAGS})
+target_link_libraries(test_usg_interval_relation_mapping ${OpenMP_CXX_FLAGS})
+target_link_libraries(test_usg_interval_relation_mapping OpenMP::OpenMP_CXX)

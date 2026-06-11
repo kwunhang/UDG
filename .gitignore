@@ -1,0 +1,30 @@
+# Build products
+/USG/build/
+/USG/build_intret/
+/Hi-PNG/build/
+/Hi-PNG/build_hipng_env/
+/Hi-PNG/bin/
+
+# Generated experiment outputs
+/perf/
+/logs/
+/outputs/
+/figures/
+/figure/
+/patch_pool_sensitivity_outputs/
+/repair_edge_ablation_outputs/
+
+# Generated/local data
+/data/
+/data/usg_data/
+
+# Local internal checks
+/scripts/check_supplement.sh
+
+# Python/cache/editor noise
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.cursor/
+.codex/
