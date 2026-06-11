@@ -1,4 +1,4 @@
-# ICDE 2027 Supplement: USG
+# Unified Dominance Graph for Interval-Predicate Approximate Nearest Neighbor Search
 
 This repository contains the method code and experiment runner for Unified Dominance Graph for Interval-Predicate
 Approximate Nearest Neighbor Search. 
