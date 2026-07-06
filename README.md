@@ -3,6 +3,9 @@
 This repository contains the method code and experiment runner for Unified Dominance Graph for Interval-Predicate
 Approximate Nearest Neighbor Search. 
 
+Check out our papers to learn more:\
+[**Unified Dominance Graph for Interval-Predicate Approximate Nearest Neighbor Search**](https://arxiv.org/abs/2606.24204)
+
 ## Layout
 
 ```text
